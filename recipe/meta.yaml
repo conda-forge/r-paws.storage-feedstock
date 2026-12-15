@@ -3,7 +3,7 @@
 
 package:
   name: r-paws.storage
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d5982336342b1f9062e5e5232f8d755640925e9146d38b60aa0f8b035eff90f3
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
